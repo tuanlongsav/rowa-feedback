@@ -1,0 +1,37 @@
+name: Báo lỗi
+description: Một chức năng không chạy đúng
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Kho này công khai. Đừng dán mật khẩu router/Wi-Fi, khoá SSH hay mã OTP.
+  - type: input
+    id: what
+    attributes:
+      label: Chức năng nào không chạy
+      placeholder: "Ví dụ: chặn mạng một thiết bị, gửi SMS, đổi kênh Wi-Fi…"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Bạn đã bấm những gì
+      placeholder: |
+        1. Mở tab Thiết bị
+        2. Bấm giữ "iPhone của Long" → Cắt mạng ngay
+        3. Báo thành công nhưng máy vẫn vào mạng được
+    validations:
+      required: true
+  - type: textarea
+    id: diag
+    attributes:
+      label: Bản chẩn đoán từ app
+      description: Dán nguyên phần app đã chép vào bộ nhớ tạm (Cài đặt → Báo lỗi → Chép).
+      render: text
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        Ảnh chụp màn hình thì kéo thả thẳng vào ô trên.
